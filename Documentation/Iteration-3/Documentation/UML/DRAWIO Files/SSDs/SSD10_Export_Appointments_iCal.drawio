@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="d1" name="SSD 10 – Export Appointments to iCal (UC21)">
+    <mxGraphModel dx="1299" dy="747" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;fontSize=17;fontStyle=1;align=left;" value="SSD 10 – Export Appointments to iCal (UC21)" vertex="1">
+          <mxGeometry height="30" width="900" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g12" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=nowrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;verticalAlign=top;spacingTop=64;labelBackgroundColor=#ffffff;align=center;size=60;fontSize=13;" value="Administrative Staff" vertex="1">
+          <mxGeometry height="432" width="30" x="105" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g13" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=56;fontSize=13;fontStyle=4;" value=":AppointmentTrackingSystem" vertex="1">
+          <mxGeometry height="432" width="211.20000000000002" x="627.6" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g14" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fontSize=12;" value="filterType = PROFESSIONAL | PATIENT | REFERRAL_TYPE&lt;br&gt;startDate defaults to today; CANCELLED appointments excluded.&lt;br&gt;No RAMQ numbers, insurance or diagnoses in the file;&lt;br&gt;a professional&#39;s calendar also omits patient names." vertex="1">
+          <mxGeometry height="88" width="432.59999999999997" x="60" y="511" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" value="exportAppointmentsToICal(filterType, filterValue, startDate [optional], filePath)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="180" as="sourcePoint" />
+            <mxPoint x="733.2" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="exportSummary(appointmentsExported, filePath)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="733.2" y="258" as="sourcePoint" />
+            <mxPoint x="120" y="258" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g3" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="noAppointmentsToExport()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="733.2" y="330" as="sourcePoint" />
+            <mxPoint x="120" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g4" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="error(msg)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="733.2" y="402" as="sourcePoint" />
+            <mxPoint x="120" y="402" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="228" width="793.2" x="60" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="g6" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" value="alt" vertex="1">
+          <mxGeometry height="26" width="60" x="60" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="g7" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[matching appointments found]" vertex="1">
+          <mxGeometry height="24" width="713.2" x="130" y="213" as="geometry" />
+        </mxCell>
+        <mxCell id="g8" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[no matching appointments]" vertex="1">
+          <mxGeometry height="24" width="713.2" x="130" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="g9" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[invalid filter or file cannot be written]" vertex="1">
+          <mxGeometry height="24" width="713.2" x="130" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="g10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="290" as="sourcePoint" />
+            <mxPoint x="853.2" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g11" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="362" as="sourcePoint" />
+            <mxPoint x="853.2" y="362" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
