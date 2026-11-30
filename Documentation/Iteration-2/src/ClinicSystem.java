@@ -3,6 +3,7 @@ public class ClinicSystem {
 
     private PatientRegistry patients;
     private ProfessionalRegistry professionals;
+    private ReferralRegistry referrals;
     private AppointmentBook appointments;
     private ServiceCatalog services;
     private SpecialtyCatalog specialties;
@@ -12,6 +13,7 @@ public class ClinicSystem {
     private ClinicSystem() {
         patients = new PatientRegistry();
         professionals = new ProfessionalRegistry();
+        referrals = new ReferralRegistry();
         appointments = new AppointmentBook();
         services = new ServiceCatalog();
         specialties = new SpecialtyCatalog();
@@ -34,6 +36,10 @@ public class ClinicSystem {
         return professionals;
     }
 
+    public ReferralRegistry getReferrals() {
+        return referrals;
+    }
+
     public AppointmentBook getAppointments() {
         return appointments;
     }
@@ -52,4 +58,5 @@ public class ClinicSystem {
 
     public AvailabilityRegistry getAvailability() {
         return availability;
-    }}
+    }
+}

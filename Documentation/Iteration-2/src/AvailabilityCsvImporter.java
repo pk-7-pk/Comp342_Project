@@ -27,10 +27,9 @@ public class AvailabilityCsvImporter {
                     }
                 }
 
-                if (header.contains("Service Code") && cols.length == 6) {
-                    system.getServices().add(new Service(cols[0], cols[1], Double.parseDouble(cols[2]),
-                            Boolean.parseBoolean(cols[3]), Boolean.parseBoolean(cols[4]),
-                            Integer.parseInt(cols[5])));
+                if (header.contains("Service Code") && cols.length == 4) {
+                    system.getServices().add(new Service(cols[0], cols[1],
+                            Boolean.parseBoolean(cols[2]), Integer.parseInt(cols[3])));
                     count++;
 
                 } else if (header.contains("Professional") && cols.length == 7) {
@@ -50,7 +49,7 @@ public class AvailabilityCsvImporter {
                         Patient p = new Patient("PT" + patientCounter, patientName[0], patientName[1], null, cols[5], cols[6]);
                         system.getPatients().add(p);
                         System.out.println(p.getPatientId() + "  " + p.getFullName());
-                        Appointment a = new Appointment(p, slot, null, "", null);
+                        Appointment a = new Appointment(p, slot, null, null, "", null);
                         slot.book();
                         system.getAppointments().add(a);
                         count++;
