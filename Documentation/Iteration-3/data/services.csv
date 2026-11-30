@@ -1,0 +1,5 @@
+Service Code,Name,Requires Referral,Duration
+GEN,General consultation,false,30
+CARD,Cardiology consultation,true,60
+DERM,Dermatology consultation,true,30
+ORTHO,Orthopedic evaluation,true,45
