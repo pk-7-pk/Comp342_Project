@@ -1,1 +1,192 @@
-<mxfile host="app.diagrams.net"><diagram id="d1" name="SSD 3 – Book an Appointment (UC1, critical)"><mxGraphModel dx="1400" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="title" value="SSD 3 – Book an Appointment (UC1, critical)" style="text;fontSize=17;fontStyle=1;align=left;" vertex="1" parent="1"><mxGeometry x="60" y="0" width="900" height="30" as="geometry"/></mxCell><mxCell id="g40" value="Administrative Staff" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=nowrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;verticalAlign=top;spacingTop=64;labelBackgroundColor=#ffffff;align=center;size=60;fontSize=13;" vertex="1" parent="1"><mxGeometry x="105.0" y="60" width="30" height="1204" as="geometry"/></mxCell><mxCell id="g41" value=":AppointmentTrackingSystem" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=56;fontSize=13;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="706.8" y="60" width="211.20000000000002" height="1204" as="geometry"/></mxCell><mxCell id="g1" value="findPatient(insuranceNumber / dateOfBirth / phoneNumber / partialName)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="180" as="sourcePoint"/><mxPoint x="812.4" y="180" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g2" value="patientList(patientId, name)" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="812.4" y="258" as="sourcePoint"/><mxPoint x="120" y="258" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g3" value="error(msg)" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="812.4" y="330" as="sourcePoint"/><mxPoint x="120" y="330" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g4" value="startBooking(patientId, bookingChannel)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="390" as="sourcePoint"/><mxPoint x="812.4" y="390" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g5" value="selectService(serviceCode)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="428" as="sourcePoint"/><mxPoint x="812.4" y="428" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g6" value="serviceInfo(name, defaultDurationMinutes, requiresReferral)" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="812.4" y="466" as="sourcePoint"/><mxPoint x="120" y="466" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g7" value="selectReferral(referralId)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="544" as="sourcePoint"/><mxPoint x="812.4" y="544" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g8" value="referralAccepted()" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="812.4" y="622" as="sourcePoint"/><mxPoint x="120" y="622" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g9" value="error(msg)" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="812.4" y="694" as="sourcePoint"/><mxPoint x="120" y="694" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g10" value="searchAvailability(professionalId [optional], specialty [optional], fromDate, toDate)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="776" as="sourcePoint"/><mxPoint x="812.4" y="776" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g11" value="availableSlots(slotId, date, startTime, endTime, professional)" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="812.4" y="814" as="sourcePoint"/><mxPoint x="120" y="814" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g12" value="confirmAppointment(slotId, reason)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="892" as="sourcePoint"/><mxPoint x="812.4" y="892" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g13" value="appointmentConfirmed(appointmentId, startTime)" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="812.4" y="970" as="sourcePoint"/><mxPoint x="120" y="970" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g14" value="error(msg)" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="812.4" y="1042" as="sourcePoint"/><mxPoint x="120" y="1042" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g15" value="addToWaitlist(patientId, professionalId or specialty, fromDate, toDate, priority [optional])" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="1136" as="sourcePoint"/><mxPoint x="812.4" y="1136" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g16" value="waitlistConfirmation(waitlistEntryId, priority)" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="812.4" y="1174" as="sourcePoint"/><mxPoint x="120" y="1174" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g17" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="60" y="212" width="872.4" height="156" as="geometry"/></mxCell><mxCell id="g18" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="60" y="212" width="60" height="26" as="geometry"/></mxCell><mxCell id="g19" value="[patient found]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="130" y="213" width="792.4" height="24" as="geometry"/></mxCell><mxCell id="g20" value="[not found]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="130" y="291" width="792.4" height="24" as="geometry"/></mxCell><mxCell id="g21" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="60" y="290" as="sourcePoint"/><mxPoint x="932.4" y="290" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="76" y="576" width="840.4" height="156" as="geometry"/></mxCell><mxCell id="g23" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="76" y="576" width="60" height="26" as="geometry"/></mxCell><mxCell id="g24" value="[referral active and belongs to patient]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="146" y="577" width="760.4" height="24" as="geometry"/></mxCell><mxCell id="g25" value="[else]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="146" y="655" width="760.4" height="24" as="geometry"/></mxCell><mxCell id="g26" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="76" y="654" as="sourcePoint"/><mxPoint x="916.4" y="654" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g27" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="60" y="498" width="872.4" height="256" as="geometry"/></mxCell><mxCell id="g28" value="opt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="60" y="498" width="60" height="26" as="geometry"/></mxCell><mxCell id="g29" value="[service requires referral]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="130" y="499" width="792.4" height="24" as="geometry"/></mxCell><mxCell id="g30" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="76" y="924" width="840.4" height="156" as="geometry"/></mxCell><mxCell id="g31" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="76" y="924" width="60" height="26" as="geometry"/></mxCell><mxCell id="g32" value="[slot still free and referral matches the slot's professional]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="146" y="925" width="760.4" height="24" as="geometry"/></mxCell><mxCell id="g33" value="[slot taken or referral invalid]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="146" y="1003" width="760.4" height="24" as="geometry"/></mxCell><mxCell id="g34" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="76" y="1002" as="sourcePoint"/><mxPoint x="916.4" y="1002" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g35" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="60" y="846" width="872.4" height="366" as="geometry"/></mxCell><mxCell id="g36" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="60" y="846" width="60" height="26" as="geometry"/></mxCell><mxCell id="g37" value="[slot chosen]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="130" y="847" width="792.4" height="24" as="geometry"/></mxCell><mxCell id="g38" value="[no slot available]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="130" y="1097" width="792.4" height="24" as="geometry"/></mxCell><mxCell id="g39" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="60" y="1096" as="sourcePoint"/><mxPoint x="932.4" y="1096" as="targetPoint"/></mxGeometry></mxCell></root></mxGraphModel></diagram></mxfile>
+<mxfile host="app.diagrams.net" pages="1"><diagram id="dtZg3qonJ-Vpz9USH6cr" name="SSD 3 – Book an Appointment">
+    <mxGraphModel dx="2291" dy="1516" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wHapNjdfkgFCmzW5cEru-1" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=nowrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;verticalAlign=top;spacingTop=64;labelBackgroundColor=#ffffff;align=center;size=60;fontSize=13;" value="Administrative Staff" vertex="1">
+          <mxGeometry height="1331" width="30" x="-150" y="-138.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=56;fontSize=13;" value=":AppointmentTrackingSystem" vertex="1">
+          <mxGeometry height="1331" width="196" x="559" y="-138.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="156" width="960" x="-219" y="45.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-4" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" value="alt" vertex="1">
+          <mxGeometry height="26" width="60" x="-219" y="45.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-5" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[patient found]" vertex="1">
+          <mxGeometry height="24" width="888" x="-121" y="46.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-219" y="123.5" as="sourcePoint" />
+            <mxPoint x="741" y="123.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-7" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[not found]" vertex="1">
+          <mxGeometry height="24" width="948" x="-121" y="129.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="156" width="928" x="-203" y="440.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-9" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" value="alt" vertex="1">
+          <mxGeometry height="26" width="60" x="-203" y="440.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-10" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[referral active and belongs to patient]" vertex="1">
+          <mxGeometry height="24" width="856" x="-121" y="441.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-11" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-203" y="518.5" as="sourcePoint" />
+            <mxPoint x="725" y="518.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-12" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[else]" vertex="1">
+          <mxGeometry height="24" width="916" x="-121" y="524.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="272" width="960" x="-219" y="352.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-14" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" value="opt" vertex="1">
+          <mxGeometry height="26" width="60" x="-219" y="352.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-15" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[service requires referral]" vertex="1">
+          <mxGeometry height="24" width="888" x="-121" y="353.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="156" width="928" x="-203" y="818.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-17" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" value="alt" vertex="1">
+          <mxGeometry height="26" width="60" x="-203" y="818.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-18" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[slot still free and referral matches the slot's professional]" vertex="1">
+          <mxGeometry height="24" width="856" x="-121" y="819.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-19" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-203" y="896.5" as="sourcePoint" />
+            <mxPoint x="725" y="896.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-20" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[slot taken or referral invalid]" vertex="1">
+          <mxGeometry height="24" width="916" x="-121" y="902.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="384" width="960" x="-219" y="730.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-22" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" value="alt" vertex="1">
+          <mxGeometry height="26" width="60" x="-219" y="730.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-23" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[slot chosen]" vertex="1">
+          <mxGeometry height="24" width="888" x="-121" y="731.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-24" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-219" y="1002.5" as="sourcePoint" />
+            <mxPoint x="741" y="1002.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-25" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[no slot available]" vertex="1">
+          <mxGeometry height="24" width="948" x="-121" y="1008.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-26" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" value="findPatient(insuranceNumber / dateOfBirth / phoneNumber / partialName)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-135" y="1.5" as="sourcePoint" />
+            <mxPoint x="657" y="1.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="patientList(patientId, name)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="657" y="97" as="sourcePoint" />
+            <mxPoint x="-135" y="97" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-28" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="error(msg)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="655" y="179" as="sourcePoint" />
+            <mxPoint x="-137" y="179" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-41" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" value="startBooking(patientId, bookingChannel)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-135" y="242" as="sourcePoint" />
+            <mxPoint x="657" y="242" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-29" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" value="selectService(serviceCode)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-135" y="287.0" as="sourcePoint" />
+            <mxPoint x="657" y="287.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-30" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="serviceInfo(name, defaultDurationMinutes, requiresReferral)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="657" y="322.0" as="sourcePoint" />
+            <mxPoint x="-135" y="322.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" value="selectReferral(referralId)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-135" y="406.0" as="sourcePoint" />
+            <mxPoint x="657" y="406.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="referralAccepted()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="657" y="495.0" as="sourcePoint" />
+            <mxPoint x="-135" y="495.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-33" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="error(msg)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="657" y="562.5" as="sourcePoint" />
+            <mxPoint x="-135" y="562.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-34" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" value="searchAvailability(professionalId [optional], specialty [optional], fromDate, toDate)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-135" y="660.0" as="sourcePoint" />
+            <mxPoint x="657" y="660.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-35" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="availableSlots(slotId, date, startTime, endTime, professional)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="655" y="698.0" as="sourcePoint" />
+            <mxPoint x="-137" y="698.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" value="confirmAppointment(slotId, reason)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-135" y="787.0" as="sourcePoint" />
+            <mxPoint x="657" y="787.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-37" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="appointmentConfirmed(appointmentId, startTime)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="657" y="873.0" as="sourcePoint" />
+            <mxPoint x="-135" y="873.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-38" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="error(msg)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="657" y="952.0" as="sourcePoint" />
+            <mxPoint x="-135" y="952.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-39" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" value="addToWaitlist(patientId, professionalId or specialty, fromDate, toDate, priority [optional])">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-135" y="1046.5" as="sourcePoint" />
+            <mxPoint x="657" y="1046.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wHapNjdfkgFCmzW5cEru-40" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="waitlistConfirmation(waitlistEntryId, priority)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="657" y="1091.0" as="sourcePoint" />
+            <mxPoint x="-135" y="1091.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>

@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Iteration 3 – Updated UML Domain Model" id="0">
-    <mxGraphModel dx="2369" dy="1763" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1653" dy="1327" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -224,7 +224,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="c41" edge="1" parent="1" source="c10" style="html=1;rounded=0;endArrow=none;fontSize=10;labelBackgroundColor=#ffffff;" target="c9" value="requests">
-          <mxGeometry relative="1" x="0.1813" y="-13" as="geometry">
+          <mxGeometry relative="1" x="-0.0371" y="-13" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -235,7 +235,7 @@
         </mxCell>
         <mxCell id="c41t" connectable="0" parent="c41" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="0..1 requestedSpecialty" vertex="1">
           <mxGeometry relative="1" x="0.85" as="geometry">
-            <mxPoint x="-13" y="-2" as="offset" />
+            <mxPoint x="-9" y="-4" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="c42" edge="1" parent="1" source="c10" style="html=1;rounded=0;endArrow=none;fontSize=10;labelBackgroundColor=#ffffff;" target="c11" value="for">
@@ -323,12 +323,12 @@
         </mxCell>
         <mxCell id="c47s" connectable="0" parent="c47" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="* appointment" vertex="1">
           <mxGeometry relative="1" x="-1" as="geometry">
-            <mxPoint x="-68" y="-6" as="offset" />
+            <mxPoint x="-70" y="-6" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="c47t" connectable="0" parent="c47" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="1 professional" vertex="1">
           <mxGeometry relative="1" x="0.85" as="geometry">
-            <mxPoint x="-16" y="-3" as="offset" />
+            <mxPoint x="-10" y="-6" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="c48" edge="1" parent="1" source="c15" style="html=1;rounded=0;endArrow=none;fontSize=10;labelBackgroundColor=#ffffff;" target="c21" value="for">
@@ -473,12 +473,12 @@
         </mxCell>
         <mxCell id="c58s" connectable="0" parent="c58" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="*" vertex="1">
           <mxGeometry relative="1" x="-0.85" as="geometry">
-            <mxPoint x="1" y="-13" as="offset" />
+            <mxPoint y="-9" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="c58t" connectable="0" parent="c58" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="1 location" vertex="1">
           <mxGeometry relative="1" x="0.85" as="geometry">
-            <mxPoint y="-15" as="offset" />
+            <mxPoint x="5" y="-14" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="c59" edge="1" parent="1" source="c8" style="html=1;rounded=0;endArrow=none;fontSize=10;labelBackgroundColor=#ffffff;" target="c11" value="requests">
@@ -555,7 +555,7 @@
         </mxCell>
         <mxCell id="c63t" connectable="0" parent="c63" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="*" vertex="1">
           <mxGeometry relative="1" x="0.8516" as="geometry">
-            <mxPoint x="-58" y="11" as="offset" />
+            <mxPoint x="-47" y="13" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="c64" edge="1" parent="1" source="c7" style="html=1;rounded=0;endArrow=none;fontSize=10;labelBackgroundColor=#ffffff;" target="c5" value="made by">
@@ -574,7 +574,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="c65" edge="1" parent="1" source="c7" style="html=1;rounded=0;endArrow=none;fontSize=10;labelBackgroundColor=#ffffff;" target="c18" value="offers">
-          <mxGeometry relative="1" x="-0.1619" y="9" as="geometry">
+          <mxGeometry relative="1" x="-0.0755" y="9" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
               <mxPoint x="455" y="790" />
@@ -592,7 +592,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="c66" edge="1" parent="1" source="c7" style="html=1;rounded=0;endArrow=none;fontSize=10;labelBackgroundColor=#ffffff;" target="c15" value="results in">
-          <mxGeometry relative="1" x="0.2008" y="14" as="geometry">
+          <mxGeometry relative="1" x="0.2218" y="10" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
               <mxPoint x="520" y="722" />
@@ -631,12 +631,12 @@
         </mxCell>
         <mxCell id="c68s" connectable="0" parent="c68" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="* allocation" vertex="1">
           <mxGeometry relative="1" x="-0.85" as="geometry">
-            <mxPoint x="-5" y="-22" as="offset" />
+            <mxPoint x="-1" y="-15" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="c68t" connectable="0" parent="c68" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="1 resource" vertex="1">
           <mxGeometry relative="1" x="1" as="geometry">
-            <mxPoint x="-51" y="-10" as="offset" />
+            <mxPoint x="-58" y="-12" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="c69" edge="1" parent="1" source="c23" style="html=1;rounded=0;endArrow=none;fontSize=10;labelBackgroundColor=#ffffff;" target="c20" value="located at">
@@ -664,9 +664,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="c73" edge="1" parent="1" source="c32" style="html=1;rounded=0;endArrow=none;fontSize=10;labelBackgroundColor=#ffffff;" target="c9" value="contains">
-          <mxGeometry relative="1" x="0.0642" y="-23" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="c73s" connectable="0" parent="c73" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="1" vertex="1">
           <mxGeometry relative="1" x="-0.85" as="geometry">
@@ -801,7 +799,7 @@
         </mxCell>
         <mxCell id="a1t" connectable="0" parent="a1" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;" value="1" vertex="1">
           <mxGeometry relative="1" x="0.85" as="geometry">
-            <mxPoint x="1" y="-9" as="offset" />
+            <mxPoint x="-10" as="offset" />
           </mxGeometry>
         </mxCell>
       </root>

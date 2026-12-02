@@ -1,1 +1,51 @@
-<mxfile host="app.diagrams.net"><diagram id="d1" name="SSD 4 – Search for Availability (UC11)"><mxGraphModel dx="1400" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="title" value="SSD 4 – Search for Availability (UC11)" style="text;fontSize=17;fontStyle=1;align=left;" vertex="1" parent="1"><mxGeometry x="60" y="0" width="900" height="30" as="geometry"/></mxCell><mxCell id="g9" value="Administrative Staff" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=nowrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;verticalAlign=top;spacingTop=64;labelBackgroundColor=#ffffff;align=center;size=60;fontSize=13;" vertex="1" parent="1"><mxGeometry x="105.0" y="60" width="30" height="360" as="geometry"/></mxCell><mxCell id="g10" value=":AppointmentTrackingSystem" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=56;fontSize=13;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="656.4" y="60" width="211.20000000000002" height="360" as="geometry"/></mxCell><mxCell id="g1" value="searchAvailability(professionalId [optional], specialty [optional], fromDate, toDate)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="180" as="sourcePoint"/><mxPoint x="762.0" y="180" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g2" value="availableSlots(slotId, date, startTime, endTime, professional)" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="762.0" y="258" as="sourcePoint"/><mxPoint x="120" y="258" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g3" value="noAvailability()" style="html=1;verticalAlign=bottom;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="762.0" y="330" as="sourcePoint"/><mxPoint x="120" y="330" as="targetPoint"/></mxGeometry></mxCell><mxCell id="g4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="60" y="212" width="822.0" height="156" as="geometry"/></mxCell><mxCell id="g5" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="60" y="212" width="60" height="26" as="geometry"/></mxCell><mxCell id="g6" value="[matching free slots exist]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="130" y="213" width="742.0" height="24" as="geometry"/></mxCell><mxCell id="g7" value="[none]" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1"><mxGeometry x="130" y="291" width="742.0" height="24" as="geometry"/></mxCell><mxCell id="g8" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="60" y="290" as="sourcePoint"/><mxPoint x="882.0" y="290" as="targetPoint"/></mxGeometry></mxCell></root></mxGraphModel></diagram></mxfile>
+<mxfile host="app.diagrams.net" pages="1"><diagram id="L8xxC8U5Nx-4KNy92huy" name="SSD 4 – Search for Availability">
+    <mxGraphModel dx="921" dy="1336" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="B9sLNizITtMEPVW1uqk1-1" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=nowrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;verticalAlign=top;spacingTop=64;labelBackgroundColor=#ffffff;align=center;size=60;fontSize=13;" value="Administrative Staff" vertex="1">
+          <mxGeometry height="418" width="30" x="390" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="B9sLNizITtMEPVW1uqk1-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=56;fontSize=13;" value=":AppointmentTrackingSystem" vertex="1">
+          <mxGeometry height="418" width="196" x="907" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="B9sLNizITtMEPVW1uqk1-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="156" width="768" x="321" y="789" as="geometry" />
+        </mxCell>
+        <mxCell id="B9sLNizITtMEPVW1uqk1-4" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=60;height=26;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=13;" value="alt" vertex="1">
+          <mxGeometry height="26" width="60" x="321" y="789" as="geometry" />
+        </mxCell>
+        <mxCell id="B9sLNizITtMEPVW1uqk1-5" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[matching availabilities exist]" vertex="1">
+          <mxGeometry height="24" width="696" x="419" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="B9sLNizITtMEPVW1uqk1-6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="321" y="867" as="sourcePoint" />
+            <mxPoint x="1089" y="867" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9sLNizITtMEPVW1uqk1-7" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[none]" vertex="1">
+          <mxGeometry height="24" width="756" x="419" y="873" as="geometry" />
+        </mxCell>
+        <mxCell id="B9sLNizITtMEPVW1uqk1-8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#ffffff;" value="searchAvailability(professionalId [optional], specialty [optional], fromDate, toDate)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="745" as="sourcePoint" />
+            <mxPoint x="1005" y="745" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9sLNizITtMEPVW1uqk1-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="availableSlots(slotId, date, startTime, endTime, professional)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="849" as="sourcePoint" />
+            <mxPoint x="405" y="849" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9sLNizITtMEPVW1uqk1-10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=0;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;" value="noAvailability()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="917" as="sourcePoint" />
+            <mxPoint x="405" y="917" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>
