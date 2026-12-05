@@ -5,18 +5,30 @@
 |Prakhar Dixit| 40327655|
 |Octavian Mihai| 40304833|
 
-### THE FINAL VIDEO (DEC 4 2026)
+## THE FINAL VIDEO (DEC 4 2026)
 
 https://drive.google.com/file/d/1w6KxtZhd9ZUvV5rp46E7XRIZe6Qa2NQT/view?usp=sharing
 
 
 
 ---
-Phase 1 submission see: [Documentation/Iteration-1](Documentation/Iteration-1)
+Phase 1 submission see: [archives/Iteration-1](archives/Iteration-1)
 
-Phase 2 submission see: [Documentation/Iteration-2](Documentation/Iteration-2)
+Phase 2 submission see: [archives/Iteration-2](archives/Iteration-2)
+
+Phase 3-4 submission see: [Final](Final)
+
+Phase 4 video see: [Final/finalvideoLink.txt](Final/finalvideoLink.txt)
 
 PDF document for the report and individual (higher quality) files for the diagrams
+
+
+
+
+
+
+
+
 
 ---
 ### Phase 2 – Proof of Concept (PoC)
