@@ -1,3 +1,0 @@
-Record and submit a 5-7-minute video demonstrating your interaction with your application.
-Upload the video file onto your repository or include a downloadable link. Make sure the
-downloadable link is accessible to all graders and it does not require additional credentials.

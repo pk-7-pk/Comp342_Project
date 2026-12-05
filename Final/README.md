@@ -51,3 +51,6 @@ Run the program and use option 1 (Import from CSV) on these files, in this order
 * Export the appointments of a **professional**, a **patient** or a **referral type** (SPECIALIST or FOLLOW_UP), from an optional start date (default: today). `.ics` is added to the file name if missing.
 * Cancelled appointments are left out. RAMQ numbers and other medical data are never exported, and patient names are left out of a professional's calendar.
 * The domain uses the `CalendarExportGateway` interface (Gateway pattern), implemented by `ICalExportGateway`.
+
+## The final video
+https://drive.google.com/file/d/1w6KxtZhd9ZUvV5rp46E7XRIZe6Qa2NQT/view?usp=sharing
